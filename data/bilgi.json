@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-15T12:48:17Z",
+  "guncelleme_utc": "2026-12-16T00:20:58Z",
   "son_mac": "2026-12-14",
   "sezon": "2627",
   "dosyalar": [
@@ -41,6 +41,6 @@
     {"ad": "SWZ.csv", "boyut": 369991, "sha256": "ed8a8fb6a403f83dd54e9a4a8f95bf8a868a97c07f4a2e635c389f04b264a310"},
     {"ad": "T1_2627.csv", "boyut": 64241, "sha256": "cb3d89aa82999b96fc1dccaa1a830a056b41d783aa278e8000f601f7ff981d5a"},
     {"ad": "USA.csv", "boyut": 799386, "sha256": "608886c5335c266e30de5a16445f9c5d00286e79ecde1b7006b1567d78c076e8"},
-    {"ad": "fixtures.csv", "boyut": 3200, "sha256": "4d44b1748b55c31cccda317770a9a68a4441dc581f247950a7194bb40a12d088"}
+    {"ad": "fixtures.csv", "boyut": 3200, "sha256": "c4d6ba2070e883587a93a535278102c9531e8bef6093c9987e730a069a02fa98"}
   ]
 }
