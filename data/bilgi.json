@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-16T23:07:37Z",
+  "guncelleme_utc": "2026-12-18T20:37:00Z",
   "son_mac": "2026-12-16",
   "sezon": "2627",
   "dosyalar": [
@@ -23,12 +23,12 @@
     {"ad": "I1_2627.csv", "boyut": 71134, "sha256": "eff5a629080f566c7f03026da411c532f60f340b922fbe25e1d27394b3a1bfa6"},
     {"ad": "I2_2627.csv", "boyut": 81025, "sha256": "b886b259a2fa83941e831a7740996500d927e0320a822642387218f19a93461a"},
     {"ad": "IRL.csv", "boyut": 365465, "sha256": "2948cb0a4972603d5b9d7434f2ce4eb77aad327641d2989c19e4176e920a3f55"},
-    {"ad": "JPN.csv", "boyut": 620763, "sha256": "bafe0d810134fb55ca20ee10c15cdb462282184fa0c05e9d6667ea9734debe59"},
+    {"ad": "JPN.csv", "boyut": 621040, "sha256": "13edb38a8720339f75db48e714ce71ea4b27651675658e89f3646581641e4ef3"},
     {"ad": "MEX.csv", "boyut": 616242, "sha256": "d62a7d6f1fcb93673765e11e66d33e66594bf2a828d491382f499438e68ccc40"},
     {"ad": "N1_2627.csv", "boyut": 67298, "sha256": "9cfb951a3347876d8d738a4a034fa1f75505c14fbaf4edf2f864cd5688acbad1"},
     {"ad": "NOR.csv", "boyut": 447861, "sha256": "b518d6be28bb318a5cf5afed45ada328260f61dbceb52372d6c7b4a9dba2424d"},
     {"ad": "P1_2627.csv", "boyut": 59322, "sha256": "be3621a47fe07705e2032672e56815ab13ee1e5979eeccacf2ba31a0d97f08e9"},
-    {"ad": "POL.csv", "boyut": 566806, "sha256": "c88a3364910def4a588d4b10cbc127cdb050e4592ae15667be7f31922ba9e897"},
+    {"ad": "POL.csv", "boyut": 567090, "sha256": "75b2a359448040c2ad1b0440972ee5fa749715c76fece9f21e7608fc50ff609b"},
     {"ad": "ROU.csv", "boyut": 580786, "sha256": "5dfae9e561c0664a7a270b5f470a7b7efd8d4c4660b57a8e4f8342f0ee478c39"},
     {"ad": "RUS.csv", "boyut": 410931, "sha256": "433389a0e6cab9d84c519fdf5195994b86cc92687acefe10920b1d06eaacaf7b"},
     {"ad": "SC0_2627.csv", "boyut": 51627, "sha256": "e9083f45b5a7c51f51ae04b7781fb4c015f1607c932d9a9a5203e112e8176852"},
@@ -41,6 +41,6 @@
     {"ad": "SWZ.csv", "boyut": 369991, "sha256": "ed8a8fb6a403f83dd54e9a4a8f95bf8a868a97c07f4a2e635c389f04b264a310"},
     {"ad": "T1_2627.csv", "boyut": 64241, "sha256": "cb3d89aa82999b96fc1dccaa1a830a056b41d783aa278e8000f601f7ff981d5a"},
     {"ad": "USA.csv", "boyut": 799386, "sha256": "608886c5335c266e30de5a16445f9c5d00286e79ecde1b7006b1567d78c076e8"},
-    {"ad": "fixtures.csv", "boyut": 3200, "sha256": "c4d6ba2070e883587a93a535278102c9531e8bef6093c9987e730a069a02fa98"}
+    {"ad": "fixtures.csv", "boyut": 51058, "sha256": "3f8016e56fcdc2e63beedf36ebd12d802cdd336cb1ee48808658b9c6c08ca1ba"}
   ]
 }
