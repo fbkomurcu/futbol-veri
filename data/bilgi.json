@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-18T20:37:00Z",
+  "guncelleme_utc": "2026-12-19T19:53:19Z",
   "son_mac": "2026-12-16",
   "sezon": "2627",
   "dosyalar": [
@@ -19,7 +19,7 @@
     {"ad": "F1_2627.csv", "boyut": 59999, "sha256": "86dd192a6c4c1a86e81a5f6d1d7fb52a161fe7993725aa559db237aee89927eb"},
     {"ad": "F2_2627.csv", "boyut": 64281, "sha256": "6ebd7f86b8f2548be09007530b6b38389838371daf39ff007db5cb216f799e8a"},
     {"ad": "FIN.csv", "boyut": 331639, "sha256": "ba7c6e03e4233f448c301afbc08edf384e052608c0c3d100a38f26e045d902c2"},
-    {"ad": "G1_2627.csv", "boyut": 46041, "sha256": "11ebb7751aa3e493f0c44b82f5892d276b2a225491584e66205e1af4312c9b57"},
+    {"ad": "G1_2627.csv", "boyut": 46049, "sha256": "7475a99ecc693915a26273f41f6d9c58d94ecf27cc2efc05d737b7c9dee3809d"},
     {"ad": "I1_2627.csv", "boyut": 71134, "sha256": "eff5a629080f566c7f03026da411c532f60f340b922fbe25e1d27394b3a1bfa6"},
     {"ad": "I2_2627.csv", "boyut": 81025, "sha256": "b886b259a2fa83941e831a7740996500d927e0320a822642387218f19a93461a"},
     {"ad": "IRL.csv", "boyut": 365465, "sha256": "2948cb0a4972603d5b9d7434f2ce4eb77aad327641d2989c19e4176e920a3f55"},
