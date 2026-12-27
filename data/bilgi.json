@@ -1,6 +1,6 @@
 {
-  "guncelleme_utc": "2026-12-24T21:21:02Z",
-  "son_mac": "2026-12-23",
+  "guncelleme_utc": "2026-12-27T11:09:06Z",
+  "son_mac": "2026-12-26",
   "sezon": "2627",
   "dosyalar": [
     {"ad": "ARG.csv", "boyut": 935075, "sha256": "0e350931fde99ff90565efc50fdcc6438a19fb6c99bce6c9a50e342b7228ccc2"},
@@ -15,7 +15,7 @@
     {"ad": "E1_2627.csv", "boyut": 128584, "sha256": "cb9220f23ba0231ff5ac7d059a53874b83809f6f7b8acc2ae18ad9b2836906aa"},
     {"ad": "E2_2627.csv", "boyut": 113901, "sha256": "30d822dec58fb2bd4d924d537fd3aa8e43b834b984d192de5c969fda392c68c4"},
     {"ad": "E3_2627.csv", "boyut": 116834, "sha256": "41eaf1441ef8564e8e66dbfd0baa49d383dc052f5a5787d609234e3e41f59383"},
-    {"ad": "EC_2627.csv", "boyut": 128390, "sha256": "d8acdfa6027ec4b570785743d39daddbc05a2456847ca3c5540ed46c56a8dd9b"},
+    {"ad": "EC_2627.csv", "boyut": 133565, "sha256": "deeb9cbc675a951dd827cb6cdb383ff3ff913217ad61a60d25525a20b11cf70e"},
     {"ad": "F1_2627.csv", "boyut": 59999, "sha256": "86dd192a6c4c1a86e81a5f6d1d7fb52a161fe7993725aa559db237aee89927eb"},
     {"ad": "F2_2627.csv", "boyut": 64281, "sha256": "6ebd7f86b8f2548be09007530b6b38389838371daf39ff007db5cb216f799e8a"},
     {"ad": "FIN.csv", "boyut": 331639, "sha256": "ba7c6e03e4233f448c301afbc08edf384e052608c0c3d100a38f26e045d902c2"},
@@ -41,6 +41,6 @@
     {"ad": "SWZ.csv", "boyut": 370683, "sha256": "6a7b2323a5d30243669afbc66176d6ce667a1b4fc55857d74591cb601fa6e98d"},
     {"ad": "T1_2627.csv", "boyut": 68481, "sha256": "b9a5615c8428989f74fa82fb88b0a639210cb77c8d9d5b37f2708ee37ea1915d"},
     {"ad": "USA.csv", "boyut": 799533, "sha256": "e11e107ceff5de34fb783d0d8fdb9097930dcfe36db3031ac7d677aead32af8e"},
-    {"ad": "fixtures.csv", "boyut": 27623, "sha256": "43318fd7f5e275f8083a567429f2827507ddb7e4a23799d34d5e8f261696df2d"}
+    {"ad": "fixtures.csv", "boyut": 27676, "sha256": "68b62b28ade13ea525a093b8b319116dc9def07f05d13f7e882ad3643a2d791a"}
   ]
 }
